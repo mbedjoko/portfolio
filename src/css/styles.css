@@ -48,6 +48,11 @@ a:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
 .links { display: flex; gap: 22px; margin-top: 6px; }
 .links a { color: var(--red); font-weight: 700; min-height: 44px; display: inline-flex; align-items: center; }
 
+.more-title { margin-top: 80px; }
+.more ul { list-style: none; padding: 0; margin-top: 12px; }
+.more li { padding-block: 14px; border-top: 1px solid var(--line); }
+.more a { color: var(--red); font-weight: 700; }
+
 /* Experience, skills and education */
 .tint { background: #eceef7; }
 .jobs { list-style: none; padding: 0; }
